@@ -2,3 +2,4 @@ config.php
 snapshots/
 node_modules/
 .DS_Store
+dist/
